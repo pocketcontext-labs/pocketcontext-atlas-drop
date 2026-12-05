@@ -1,4 +1,6 @@
-# PocketContext Atlas for Drop
+# PocketContext Atlas for Drop (Archived)
+
+**Archived read-only.** Merged back into `pocketcontext-labs/pocketcontext-atlas` in `v0.26.0`. Do not make new changes here; all Atlas and Atlas Drop development lives in `pocketcontext-atlas`.
 
 Read [drop/README.md](drop/README.md) before changing the Drop guest. Changes in this repository target the Drop executable. Keep origin on the derivative and upstream on Atlas. Preserve the single-owner contract, the volume fencing and app identity checks. Release guest artifacts with drop/build.sh. Upstream container deployment instructions below apply to upstream hosted instances.
 

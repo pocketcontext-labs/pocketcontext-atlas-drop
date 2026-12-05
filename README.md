@@ -1,6 +1,8 @@
-# PocketContext Atlas for Drop
+# PocketContext Atlas for Drop (Archived)
 
-This history-preserving Atlas derivative runs official workspaces on Drop. See the [Drop guest build, verification and recovery guide](drop/README.md).
+> **Archived:** Merged back into [pocketcontext-labs/pocketcontext-atlas](https://github.com/pocketcontext-labs/pocketcontext-atlas) in **Atlas 0.26.0** (`v0.26.0`). All self-hosted and PocketContext Drop releases now ship from `pocketcontext-labs/pocketcontext-atlas`. This repository is retained read-only so historical `v0.25.0-drop.*` releases and commit URLs remain reachable.
+
+This history-preserving Atlas derivative ran official workspaces on Drop through `v0.25.0-drop.6`. See the [Drop guest build, verification and recovery guide](drop/README.md).
 
 Formerly PocketContext; the knowledge base of the PocketContext family, a single binary named `pocketcontext-atlas`. See [what changed in 0.25.0](docs/releases/0.25.0.md) and the [upgrade runbook](docs/upgrades.md) for moving an existing PocketContext 0.24.x installation.
 
